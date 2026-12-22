@@ -1,0 +1,19 @@
+# Session & Private Keys
+token.txt
+solver_key.txt
+*.key
+*.pem
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Node / OS / Cloudflare
+node_modules/
+.wrangler/
+.DS_Store
+Thumbs.db
